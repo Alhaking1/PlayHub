@@ -1,0 +1,28 @@
+# Build outputs & binaries
+*.apk
+*.aab
+*.keystore
+*.jks
+apkout/
+sdkout/
+sdk-jars/
+sdk/
+tmpcls/
+sdkopy.done
+build-log.txt
+emulator-log.txt
+device-results.txt
+
+# Android build intermediates & mirrored assets
+android/
+android-manual/obj/
+android-manual/assets/www/
+
+# Dependencies & caches
+node_modules/
+__pycache__/
+scratch/
+
+# Local test & debug screenshots
+device-*.png
+screen_test.png

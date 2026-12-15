@@ -1,0 +1,8 @@
+{
+  "appId": "com.quoridorstudio.quoridorpro",
+  "appName": "Quoridor Pro",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false
+  }
+}
